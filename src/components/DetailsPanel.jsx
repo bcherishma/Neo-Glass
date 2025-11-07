@@ -1,5 +1,6 @@
 import React from "react";
 import { MdClose } from "react-icons/md";
+import CpuUsageTable from "./CpuUsageTable";
 
 export default function DetailsPanel({ run, onClose }) {
   return (
@@ -70,6 +71,8 @@ export default function DetailsPanel({ run, onClose }) {
                 </div>
               </div>
             </section>
+
+            <CpuUsageTable predictions={run.predictions} />
           </>
         )}
       </aside>
